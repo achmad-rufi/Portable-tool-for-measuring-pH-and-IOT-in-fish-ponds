@@ -1,0 +1,19 @@
+# Build & IDE artifacts
+build/
+.pio/
+.vscode/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+
+# Secrets / Config
+secrets.h
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

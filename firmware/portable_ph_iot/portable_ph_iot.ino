@@ -3,9 +3,9 @@
 // ==========================================
 
 // --- 1. KONFIGURASI BLYNK ---
-#define BLYNK_TEMPLATE_ID "TMPL66VNal4OI"
+#define BLYNK_TEMPLATE_ID "YOUR_BLYNK_TEMPLATE_ID"
 #define BLYNK_TEMPLATE_NAME "Portable PH dan water level"
-#define BLYNK_AUTH_TOKEN "PqB_ai3MV3L_TvBQk4_HuxRMmR2xjaQI"
+#define BLYNK_AUTH_TOKEN "YOUR_BLYNK_AUTH_TOKEN"
 // ==========================================
 // KODE FINAL: PH PETANI + BATERAI TERKALIBRASI (1.09)
 // ==========================================
